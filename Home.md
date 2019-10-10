@@ -25,54 +25,38 @@ Diferença máxima:<br>
 ### Moeda 2
 
 Preço na hora da notícia:
-
 Pico de preço:
-
 Diferença máxima:
-
-IMAGEM
+![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 3
 
 Preço na hora da notícia:
-
 Pico de preço:
-
 Diferença máxima:
-
-IMAGEM
+![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 4
 
 Preço na hora da notícia:
-
 Pico de preço:
-
 Diferença máxima:
-
-IMAGEM
+![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 5
 
 Preço na hora da notícia:
-
 Pico de preço:
-
 Diferença máxima:
-
-IMAGEM
+![teste](https://i.imgur.com/9KmJ8PD.png)
 
 # Mudanças de preço das últimas X moedas listadas na Huobi
 
 ### Moeda 1
-
 Preço na hora da notícia:
-
 Pico de preço:
-
 Diferença máxima:
-
-IMAGEM
+![teste](https://i.imgur.com/9KmJ8PD.png)
 
 # Parcerias
 
