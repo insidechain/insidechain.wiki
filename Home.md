@@ -5,7 +5,7 @@ Notícias com data marcada como halvings são precificadas antes do aconteciment
 ## Halvings
 ### Litecoin
 Data: xx/xx/xx<br>
-Mudança de preço após o acontecimento<br>
+Fundo máximo: X% em X dias<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 
@@ -25,45 +25,41 @@ Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) ex
 # Mudanças de preço das últimas X moedas listadas na Binance
 
 ### Moeda 1<br>
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 2
-
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 3
-
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 4
-
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 ### Moeda 5
-
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 # Mudanças de preço das últimas X moedas listadas na Huobi
 
 ### Moeda 1
-Preço na hora da notícia:<br>
-Pico de preço:<br>
-Diferença máxima:<br>
+Preço na hora da notícia: 0.00000 BTC<br>
+Pico de preço:  0.00000 BTC<br>
+Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 # Parcerias
