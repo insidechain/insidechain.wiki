@@ -11,6 +11,7 @@ Fundo máximo: X% em X dias<br>
 
 # Notícias relâmpagos
 Notícias relâmpagos pegam todos de surpresa, listagens em exchanges, parcerias entre empresas, etc. esta é uma ótima oportunidade para fazer trades de curto prazo com grandes chances de bons lucros. Outro ponto a ser destacado é que dificilmente uma notícia destas fará com que a moeda caia de valor, ao menos não durante o primeiro dia.
+
 Vale citar o 12º axioma de Zurique: Planejamento:
 > Planejamentos a longo prazo geram a perigosa crença de que o futuro está sob controle. É importante jamais levar muito a sério os seus planos a longo prazo, nem os de quem quer que seja.
 
