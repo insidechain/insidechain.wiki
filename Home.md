@@ -21,6 +21,7 @@ Vale citar o 12º axioma de Zurique: Planejamento:
 Conclusão: _Não planeje investimentos a longo prazo. O mundo dos negócios se modifica a cada dia. O único plano a longo prazo que um especulador precisa ter é o de ficar rico._
 
 Por grandes exchanges, que impactam imediatamente o preço de uma moeda, podemos destacar: Binance, Coinbase, Huobi, Upbit, 
+
 Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) exchange(s) grande(s), tendo uma alta menor.
 
 # Mudanças de preço das últimas X moedas listadas na Binance
