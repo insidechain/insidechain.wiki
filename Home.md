@@ -1,6 +1,7 @@
 Notícias afetam o preço, há dois tipos de notícia, **notícias com data para o acontecimento de um evento**, e **notícias relâmpagos** que por conta de um NDA (Non Disclosure Agreement) ninguém sabe antes.
 
-#Notícias com data marcada
+# Notícias com data marcada
+
 Notícias com data marcada como halvings são precificadas antes do acontecimento e acabam fazendo o preço cair no dia do acontecimento, ou até mesmo antes, o que não será nosso foco, todavia mostraremos um exemplo:
 ## Halvings
 ### Litecoin
