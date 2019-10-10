@@ -2,8 +2,10 @@ Notícias afetam o preço, há dois tipos de notícia, notícias com data para o
 
 Notícias com data marcada, como halvings são precificadas antes do acontecimento e acabam fazendo o preço cair no dia do acontecimento, ou até mesmo antes, um caso recente foi o halving do LTC:
 
-Halving Litecoin
+## Halving Litecoin
+
 Data: xx/xx/xx
+
 Mudança de preço após o acontecimento
 
 
