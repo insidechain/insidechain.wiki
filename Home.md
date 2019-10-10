@@ -16,6 +16,7 @@ Vale citar o 12º axioma de Zurique: Planejamento:
 
 16º axioma menor:
 > Fuja de investimentos de longo prazo.
+
 Conclusão: _Não planeje investimentos a longo prazo. O mundo dos negócios se modifica a cada dia. O único plano a longo prazo que um especulador precisa ter é o de ficar rico._
 
 Por grandes exchanges, que impactam imediatamente o preço de uma moeda, podemos destacar: Binance, Coinbase, Huobi, Upbit, 
