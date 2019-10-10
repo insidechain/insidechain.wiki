@@ -16,46 +16,70 @@ Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) ex
 
 # Mudanças de preço das últimas X moedas listadas na Binance
 
-## Moeda 1<br>
+### Moeda 1<br>
 Preço na hora da notícia:<br>
 Pico de preço:<br>
 Diferença máxima:<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
-Moeda 2
+### Moeda 2
+
 Preço na hora da notícia:
+
 Pico de preço:
+
 Diferença máxima:
+
 IMAGEM
 
-Moeda 3
+### Moeda 3
+
 Preço na hora da notícia:
+
 Pico de preço:
+
 Diferença máxima:
+
 IMAGEM
 
-Moeda 4
+### Moeda 4
+
 Preço na hora da notícia:
+
 Pico de preço:
+
 Diferença máxima:
+
 IMAGEM
 
-Moeda 5
+### Moeda 5
+
 Preço na hora da notícia:
+
 Pico de preço:
+
 Diferença máxima:
+
 IMAGEM
 
-Mudanças de preço das últimas X moedas listadas na Huobi
+# Mudanças de preço das últimas X moedas listadas na Huobi
 
-Moeda 1
+### Moeda 1
+
 Preço na hora da notícia:
+
 Pico de preço:
+
 Diferença máxima:
+
 IMAGEM
 
-Parcerias
+# Parcerias
+
 Enjin vs Samsung
+
 Tomo vs Chainlink
 
+
 Falar sobre volume
+exchanges que a moeda está sendo negociada antes
