@@ -12,12 +12,12 @@ Notícias relâmpagos pegam todos de surpresa, listagens em exchanges, parcerias
 Por grandes exchanges, que impactam imediatamente o preço de uma moeda, podemos destacar: Binance, Coinbase, Huobi, Upbit, 
 Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) exchange(s) grande(s), tendo uma alta menor.
 
-Mudanças de preço das últimas X moedas listadas na Binance
+# Mudanças de preço das últimas X moedas listadas na Binance
 
-Moeda 1
-Preço na hora da notícia:
-Pico de preço:
-Diferença máxima:
+## Moeda 1<br>
+Preço na hora da notícia:<br>
+Pico de preço:<br>
+Diferença máxima:<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
 Moeda 2
