@@ -29,7 +29,7 @@ Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) ex
 
 ### TOMO<br>
 Data notícia: 23/08/2019 - 10:43:17<br>
-Preço na hora da notícia: 0,00005012‬ BTC (Huobi)<br>
+Preço na hora da notícia: 0,00005012‬ BTC<br>
 1º pico de preço:  0,00006059 BTC<br>
 Tempo: 3m<br>
 Diferença máxima: 20,89%<br>
@@ -75,7 +75,7 @@ Diferença máxima: X%<br>
 
 ### VIDY
 Data notícia: 30/09/2019 - 12:07:53<br>
-Preço na hora da notícia: 0,000000217‬ BTC (Huobi)<br>
+Preço na hora da notícia: 0,000000217‬ BTC<br>
 1º pico de preço:  0,000000302 BTC<br>
 Tempo: 2h 9min<br>
 Diferença máxima: 40,94%<br>
