@@ -76,9 +76,9 @@ Diferença máxima: 40,94%<br>
 2º pico de preço: 0,000000313<br>
 Tempo: 6d 21h<br>
 Diferença máxima: 48,68%<br>
-![pico 1](https://i.imgur.com/SM6Dodj.png)
-VIDY/BTC 3m - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
-![pico 2](https://i.imgur.com/zZYDcD5.png)
+![pico 1](https://i.imgur.com/SM6Dodj.png)<br>
+VIDY/BTC 3m - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC<br>
+![pico 2](https://i.imgur.com/zZYDcD5.png)<br>
 VIDY/BTC 1h - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
 
 ### NKN
@@ -90,9 +90,9 @@ Diferença máxima: 11,19% <br>
 2º pico de preço: 0,00000388 BTC<br>
 Tempo: 11d<br>
 Diferença máxima: 44,78% <br>
-![pico 1](https://i.imgur.com/u3b5v2K.png)
-NKN/BTC 3m - https://br.tradingview.com/chart/Dd00vMUI/
-![pico 2](https://i.imgur.com/v5DFt3s.png)
+![pico 1](https://i.imgur.com/u3b5v2K.png)<br>
+NKN/BTC 3m - https://br.tradingview.com/chart/Dd00vMUI/<br>
+![pico 2](https://i.imgur.com/v5DFt3s.png)<br>
 NKN/BTC 1h - https://br.tradingview.com/chart/Dd00vMUI/
 
 # Mudanças de preço das últimas X moedas listadas na Huobi
