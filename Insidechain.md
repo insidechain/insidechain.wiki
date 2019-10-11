@@ -76,9 +76,9 @@ Diferença máxima: 40,94%<br>
 2º pico de preço: 0,000000313<br>
 Tempo: 6d 21h<br>
 Diferença máxima: 48,68%<br>
-![Pico 1]([img]https://i.imgur.com/SM6Dodj.png[/img])
+![Pico 1](https://i.imgur.com/SM6Dodj.png)
 VIDY/BTC 3m - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
-![Pico 2]([img]https://i.imgur.com/zZYDcD5.png[/img])
+![Pico 2](https://i.imgur.com/zZYDcD5.png)
 VIDY/BTC 1h - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
 
 ### NKN
