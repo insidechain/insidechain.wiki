@@ -137,3 +137,18 @@ HC, pico1: 10,26%
 1d 3h 33m
 pico2: -
 [img]https://i.imgur.com/ufYbj5I.png[/img]
+
+
+
+tomo
+23 agosto - 10 43 17
+pico 1 - 20,89% - 3 minutos
+5012
+6059
+
+pico 2
+
+5012 - 7131
+1d 21h
+42.28%
+[img]https://i.imgur.com/oYHgUqE.png[/img]
