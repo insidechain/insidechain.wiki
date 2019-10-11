@@ -113,32 +113,43 @@ Tomo vs Chainlink
 Falar sobre volume
 exchanges que a moeda está sendo negociada antes
 
+# Adição de novos pares de moedas já listadas na Binance
+### REN
+Adição: REN/USDT
+Data notícia: 25/09/2019 - 04:27:18<br>
+Preço na hora da notícia: 0,00000407 BTC<br>
+1º pico de preço: X BTC<br>
+Tempo: 5m <br>
+Diferença máxima: 8,60% <br>
+2º pico de preço: 0,00000719 BTC<br>
+Tempo: 15d 3h<br>
+Diferença máxima: 92,87% <br>
+![pico 1](https://i.imgur.com/npNW71g.png)<br>
+LINK TV
 
-adição de pares
+### RVN
+Adição: RVN/USDT
+Data notícia: 25/09/2019 - 04:27:18<br>
+Preço na hora da notícia: 0,00000309 BTC<br>
+1º pico de preço: Pouca diferença<br>
+Tempo: 1m <br>
+Diferença máxima: Pouca diferença<br>
+2º pico de preço: 0,00000441 BTC<br>
+Tempo: 16d 8h<br>
+Diferença máxima: 47,57% <br>
+![pico 1](https://i.imgur.com/npNW71g.png)<br>
+LINK TV
 
-25 set 2019 
-4 27 18 AM
-add pares REN RVN HC / USDT
-
-REN, pico1: 8,60% - 5 minutos
-pico2: 92.87%
-407-719
-15d 3h
-[img]https://i.imgur.com/npNW71g.png[/img]
-
-RVN, pico1: poucos %, 1-2 minutos
-pico2: 47,57%
-309 - 441
-16d 8h
-
-
-HC, pico1: 10,26%
-1851 - 1966
-1d 3h 33m
-pico2: -
-[img]https://i.imgur.com/ufYbj5I.png[/img]
-
-
+### HC
+Adição: HC/USDT
+Data notícia: 25/09/2019 - 04:27:18<br>
+Preço na hora da notícia: 0,00001851 BTC<br>
+1º pico de preço: 0,00001966 BTC<br>
+Tempo: 1d 3h 33m <br>
+Diferença máxima: 10,26%<br>
+2º pico de preço: -
+![pico 1](https://i.imgur.com/ufYbj5I.png)<br>
+LINK TV
 
 tomo
 23 agosto - 10 43 17
