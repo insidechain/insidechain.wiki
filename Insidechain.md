@@ -65,7 +65,7 @@ Pico de preço:  0.00000 BTC<br>
 Diferença máxima: X%<br>
 ![teste](https://i.imgur.com/9KmJ8PD.png)
 
-# Votação de moeda da comunidade da Binance
+# Votação de _moeda da comunidade_ da Binance
 
 ### VIDY
 Data notícia: 30/09/2019 - 12:07:53
