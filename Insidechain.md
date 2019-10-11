@@ -93,6 +93,7 @@ Diferença máxima: 44,78% <br>
 ![pico 1](https://i.imgur.com/u3b5v2K.png)
 NKN/BTC 3m - https://br.tradingview.com/chart/Dd00vMUI/
 ![pico 2](https://i.imgur.com/v5DFt3s.png)
+NKN/BTC 1h - https://br.tradingview.com/chart/Dd00vMUI/
 
 # Mudanças de preço das últimas X moedas listadas na Huobi
 
