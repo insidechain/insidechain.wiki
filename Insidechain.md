@@ -112,3 +112,28 @@ Tomo vs Chainlink
 
 Falar sobre volume
 exchanges que a moeda está sendo negociada antes
+
+
+adição de pares
+
+25 set 2019 
+4 27 18 AM
+add pares REN RVN HC / USDT
+
+REN, pico1: 8,60% - 5 minutos
+pico2: 92.87%
+407-719
+15d 3h
+[img]https://i.imgur.com/npNW71g.png[/img]
+
+RVN, pico1: poucos %, 1-2 minutos
+pico2: 47,57%
+309 - 441
+16d 8h
+
+
+HC, pico1: 10,26%
+1851 - 1966
+1d 3h 33m
+pico2: -
+[img]https://i.imgur.com/ufYbj5I.png[/img]
