@@ -27,11 +27,17 @@ Note que o impacto tem diferença caso a moeda já esteja listada em outra(s) ex
 
 # Mudanças de preço das últimas X moedas listadas na Binance
 
-### Moeda 1<br>
-Preço na hora da notícia: 0.00000 BTC<br>
-Pico de preço:  0.00000 BTC<br>
-Diferença máxima: X%<br>
-![teste](https://i.imgur.com/9KmJ8PD.png)
+### TOMO<br>
+Data notícia: 23/08/2019 - 10:43:17<br>
+Preço na hora da notícia: 0,00005012‬ BTC (Huobi)<br>
+1º pico de preço:  0,00006059 BTC<br>
+Tempo: 3m<br>
+Diferença máxima: 20,89%<br>
+2º pico de preço: 0,00007131<br>
+Tempo: 1d 21h<br>
+Diferença máxima: 42,28%<br>
+![pico 2](https://i.imgur.com/oYHgUqE.png)<br>
+TOMO/BTC 1h - https://www.kucoin.com/trade/TOMO-BTC
 
 ### Moeda 2
 Preço na hora da notícia: 0.00000 BTC<br>
@@ -125,7 +131,7 @@ Diferença máxima: 8,60% <br>
 Tempo: 15d 3h<br>
 Diferença máxima: 92,87% <br>
 ![pico 1](https://i.imgur.com/npNW71g.png)<br>
-LINK TV
+REN/BTC 1h - LINK TV
 
 ### RVN
 Adição: RVN/USDT
@@ -138,7 +144,7 @@ Diferença máxima: Pouca diferença<br>
 Tempo: 16d 8h<br>
 Diferença máxima: 47,57% <br>
 ![pico 1](https://i.imgur.com/npNW71g.png)<br>
-LINK TV
+RVN/BTC 1h - LINK TV
 
 ### HC
 Adição: HC/USDT
@@ -149,17 +155,4 @@ Tempo: 1d 3h 33m <br>
 Diferença máxima: 10,26%<br>
 2º pico de preço: -
 ![pico 1](https://i.imgur.com/ufYbj5I.png)<br>
-LINK TV
-
-tomo
-23 agosto - 10 43 17
-pico 1 - 20,89% - 3 minutos
-5012
-6059
-
-pico 2
-
-5012 - 7131
-1d 21h
-42.28%
-[img]https://i.imgur.com/oYHgUqE.png[/img]
+HC/BTC LINK TV
