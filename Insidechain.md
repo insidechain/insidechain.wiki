@@ -68,7 +68,7 @@ Diferença máxima: X%<br>
 # Votação de _moeda da comunidade_ da Binance
 
 ### VIDY
-Data notícia: 30/09/2019 - 12:07:53
+Data notícia: 30/09/2019 - 12:07:53<br>
 Preço na hora da notícia: 0,000000217‬ BTC (Huobi)<br>
 1º pico de preço:  0,000000302 BTC<br>
 Tempo: 2h 9min<br>
@@ -82,7 +82,7 @@ VIDY/BTC 3m - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
 VIDY/BTC 1h - https://br.tradingview.com/chart/?symbol=HUOBI%3AVIDYBTC
 
 ### NKN
-Data notícia: 30/09/2019 - 12:07:53
+Data notícia: 30/09/2019 - 12:07:53<br>
 Preço na hora da notícia: 0,00000268 BTC<br>
 1º pico de preço: 0,00000298 BTC<br>
 Tempo: 3h 27min <br>
